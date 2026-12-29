@@ -1,0 +1,17 @@
+{
+  "name": "eve-waiting-session-memory",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "eve build",
+    "repro": "node repro.mjs"
+  },
+  "dependencies": {
+    "ai": "7.1.22",
+    "eve": "1.30.0",
+    "zod": "4.6.7"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}
